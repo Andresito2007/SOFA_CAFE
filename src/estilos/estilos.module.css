@@ -1,0 +1,213 @@
+
+
+.img {  
+  margin: 0 auto;     
+}
+
+.img img {
+  width: 2150px;
+  height: 800px;     
+  object-fit: cover;
+  display: block;      
+}
+
+.img_reservas{
+  width: 2150px;
+  height: 800px;
+}
+.miEstilo {
+  width: 17px;
+  background-color: black;
+  
+}
+.navGrande{
+  padding-top: 22px !important;
+  padding-bottom: 22px !important;
+  font-size: 20px !important; 
+}
+.brand{
+  font-size: 36px !important;
+  font-weight: 800 !important;
+}
+.link{
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  padding-left: 14px !important;
+  padding-right: 14px !important;
+}
+
+
+.footer {
+  background-color: black;
+  color: white;
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  padding-left: 20px;
+  text-align: left;
+}
+.footerTitle {
+  font-size: 32px; 
+  font-weight: 400;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+  margin-bottom: 25px;
+}
+
+.footerNav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.footerLink {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+
+.footerLink:hover {
+  opacity: 0.7;
+}
+
+.copyright {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 20px;
+}
+
+.FOOTER_RESERVACION{
+  background-color: #A32668;
+}
+
+.ESTILO_RESERVA{
+ background-color: #A32668;
+ color: white; 
+}
+
+.seccion_reservas{
+  background-color: #A32668;
+  color: white;
+}
+
+.btnOutline {
+  background-color: #E9A93B;
+  color: white;
+  border: 2px solid #E9A93B;
+  border-radius: 50px;
+  padding: 15px 40px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+
+.fondo{
+  background-color:  #A32668;
+  color: white;
+}
+.carta1{
+  text-align: center;
+  color: white;
+}
+
+.imagen_sofa{
+  text-align: center;
+  background-color: #A32668 ;
+  width: 2155px;
+  
+  
+}
+.imagen_sofa img {
+  width: 1200px; 
+  height: 500px;  
+
+}
+
+.carta2{
+  text-align: center;
+  color: white;
+  font-size: 30px;
+}
+
+.btnOutline:hover {
+  background-color: #d9962f;
+  border-color: #d9962f;
+  color: white;
+}
+
+.seccion_bienvenida{
+    background-color: #A32668;
+    width: 2150px;
+}
+
+.seccion_menu{
+    background-color: black;
+    width: 2155px;
+}
+
+.cono_reserva4{
+    background-color: black;
+    width: 2155px;
+}
+
+
+
+.parrafo{
+  color: white;
+}
+
+.seccion_atencion{
+    background-color: white;
+}
+
+.imagenp{
+  margin-left: 270px; 
+}
+
+.imagen_menu{
+  width: 100%;          
+  max-width: 100%;     
+  height: 370px;        
+  object-fit: cover;   
+  display: block;       
+  border-radius: 12px;
+}
+@media (max-width: 768px){
+  .imagen_menu{
+    height: 280px;      
+  }
+}
+
+
+.reservas_h1{
+  text-align: center;
+  color: yellow;
+  font-size: 85px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+
+}
+
+.reservas_p{
+  text-align: center;
+  color: white;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
